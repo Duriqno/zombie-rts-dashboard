@@ -27,18 +27,18 @@
 <body>
 <main>
   <h1>🧟 Zombie RTS — team dashboard</h1>
-  <div class="meta">Generated: 2026-12-30 08:29 UTC | HEAD: <code>f929ee6</code> Zombie RTS: session G10 — the pending simulated raid is interceptable: send_intercept(-1) spawns a hunt squad toward the sim's live position (chases it as raid_in decreases, latches onto the real raider when it fires), the Incoming raids box lists the pending sim row with G7-1 odds preview + Intercept button, sim marker tooltip marked '(incoming raid)'. Sim road route cached per raid cycle so per-tick _sim_raider stays cheap. G5 banner unchanged. · refresh: <code>bash tools/update_dashboard.sh</code> · source: <code>docs/DASHBOARD.md</code></div>
+  <div class="meta">Generated: 2027-01-02 00:37 UTC | HEAD: <code>ff2ab48</code> Map/raid audit fixes (session fix-map-raid): M28 keypoints re-snapped off water in separate_pois, raiders follow the cardboard road graph, raid_period default unified to 180s, RoadGraph _nearest_node returns the truly nearest endpoint, gen_pois procedural fallback when the cardboard keypoint filter empties the list, make_graveyard sheet path overridable via MAPGEN_SHEET and no more fake uid in the generated .import. New regression test tests/keypoint_water_raidpath_test.gd. · refresh: <code>bash tools/update_dashboard.sh</code> · source: <code>docs/DASHBOARD.md</code></div>
 
   <h2>Team ("employees")</h2>
   <table>
     <thead><tr><th>Employee</th><th>Session tags</th><th>Status</th><th>Done</th><th>Latest commit</th><th>%</th></tr></thead>
     <tbody>
-      <tr><td>🎨 UI Lead (8acc47be)</td><td><code>U*</code></td><td>active</td><td>28</td><td><code>437a507</code></td><td>n/a</td></tr>
-      <tr><td>🎮 Gameplay (5e26aac5)</td><td><code>G*</code></td><td>active</td><td>12</td><td><code>f929ee6</code></td><td>n/a</td></tr>
-      <tr><td>🗺️ World Map &amp; UX (61dd7370)</td><td><code>M*</code></td><td>active</td><td>33</td><td><code>79ade99</code></td><td>n/a</td></tr>
-      <tr><td>✅ QA &amp; Docs (02be1e20)</td><td><code>Q*</code></td><td>active</td><td>4</td><td><code>de16f8f</code></td><td>n/a</td></tr>
+      <tr><td>🎨 UI Lead (8acc47be)</td><td><code>U*</code></td><td>active</td><td>31</td><td><code>8bd097b</code></td><td>n/a</td></tr>
+      <tr><td>🎮 Gameplay (5e26aac5)</td><td><code>G*</code></td><td>active</td><td>29</td><td><code>89b4233</code></td><td>n/a</td></tr>
+      <tr><td>🗺️ World Map &amp; UX (61dd7370)</td><td><code>M*</code></td><td>active</td><td>39</td><td><code>ba9e4ec</code></td><td>n/a</td></tr>
+      <tr><td>✅ QA &amp; Docs (02be1e20)</td><td><code>Q*</code></td><td>active</td><td>5</td><td><code>7b62928</code></td><td>n/a</td></tr>
       <tr><td>🔊 Audio (bd6b85ab)</td><td><code>A*</code></td><td>active</td><td>1</td><td><code>f28ab4e</code></td><td>n/a</td></tr>
-      <tr><td>🗺️ Map Generator (29d6a8f1)</td><td><code>mapgen*</code></td><td>active</td><td>2</td><td><code>4114ae4</code></td><td>n/a</td></tr>
+      <tr><td>🗺️ Map Generator (29d6a8f1)</td><td><code>mapgen*</code></td><td>active</td><td>3</td><td><code>7f4f24a</code></td><td>n/a</td></tr>
     </tbody>
   </table>
   <p class="meta">Status = commits on main in recent history ("active"); live idle/working state is in the Vibe session list. % = n/a (no machine-readable assigned-task list; done counts shown).</p>
